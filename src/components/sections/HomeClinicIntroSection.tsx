@@ -14,7 +14,7 @@ export function HomeClinicIntroSection() {
           {/* Left: Large Clinic Photograph */}
           <div className="lg:col-span-6">
             <PhotographicFrame
-              src="/images/clinic/treatment-room.webp"
+              src="/images/clinic/treatment-room.jpg"
               alt="Dentist examining an adult patient in a contemporary white and teal treatment room"
               className="aspect-[4/3] w-full rounded-[24px]"
             />
@@ -71,18 +71,20 @@ export function HomeClinicIntroSection() {
                 <Link
                   key={doc.slug}
                   href={`/doctors/${doc.slug}`}
-                  className="group flex items-center gap-3.5 rounded-2xl bg-[#F6F8F9] p-3.5 transition-colors hover:bg-[#E5F2F5]"
+                  className="group flex items-center gap-4 rounded-2xl bg-[#F6F8F9] p-4 transition-colors hover:bg-[#E5F2F5]"
                 >
                   <PhotographicFrame
                     src={doc.image}
                     alt={doc.imageAlt}
-                    className="h-14 w-14 shrink-0 rounded-xl"
+                    className="h-16 w-16 shrink-0 rounded-xl"
                   />
                   <div className="min-w-0">
-                    <p className="truncate text-sm font-semibold text-[#17252B] group-hover:text-[#103D48]">
+                    <p className="truncate text-base font-semibold text-[#17252B] group-hover:text-[#103D48]">
                       {doc.name}
                     </p>
-                    <p className="text-xs text-[#52636B]">{doc.focus}</p>
+                    <p className="text-xs font-medium text-[#52636B]">
+                      {doc.focus}
+                    </p>
                   </div>
                 </Link>
               ))}

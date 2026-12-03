@@ -28,7 +28,7 @@ export default function ContactPage() {
                 preview the enquiry experience.
               </p>
               <PhotographicFrame
-                src="/images/clinic/lounge.webp"
+                src="/images/clinic/lounge.jpg"
                 alt="Bright modern dental clinic waiting lounge"
                 className="aspect-[4/3] w-full rounded-[20px]"
               />

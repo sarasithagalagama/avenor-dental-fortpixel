@@ -30,7 +30,7 @@ export function FinalAppointmentCta() {
 
           <div className="lg:col-span-7 min-h-[280px] lg:min-h-[420px]">
             <PhotographicFrame
-              src="/images/campaigns/cta-clinic-room.webp"
+              src="/images/campaigns/cta-clinic-room.jpg"
               alt="Contemporary white dental treatment room with a soft-teal dental chair and natural daylight"
               className="h-full w-full"
             />

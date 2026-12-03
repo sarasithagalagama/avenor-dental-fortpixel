@@ -11,7 +11,7 @@ export function SiteFooter() {
         <div className="grid grid-cols-1 gap-12 md:grid-cols-2 lg:grid-cols-12">
           {/* Brand Column */}
           <div className="lg:col-span-4 space-y-5">
-            <BrandLogo variant="light" />
+            <BrandLogo variant="light" size="lg" />
             <p className="max-w-sm text-sm leading-relaxed text-[#E5F2F5]/90">
               {SITE_CONFIG.tagline} {SITE_CONFIG.supportingTagline}
             </p>

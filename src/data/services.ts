@@ -16,7 +16,7 @@ export const DENTAL_SERVICES: DentalService[] = [
       "A visual examination of teeth, gums, and bite alignment in a modern treatment suite.",
       "Clear, plain-language explanation of findings and preventive care options.",
     ],
-    image: "/images/services/examination.webp",
+    image: "/images/services/examination.jpg",
     imageAlt:
       "Dentist performing a gentle routine dental examination on a calm adult patient",
     doctorSlugs: ["dr-adrian-cole", "dr-ethan-morgan"],
@@ -49,7 +49,7 @@ export const DENTAL_SERVICES: DentalService[] = [
       "Gentle scaling and polishing using modern, low-discomfort hygiene instruments.",
       "Tailored guidance on maintaining gum health between visits.",
     ],
-    image: "/images/services/cleaning.webp",
+    image: "/images/services/cleaning.jpg",
     imageAlt:
       "Dental hygienist performing a gentle professional teeth cleaning on a relaxed adult patient",
     doctorSlugs: ["dr-adrian-cole", "dr-maya-bennett"],
@@ -81,7 +81,7 @@ export const DENTAL_SERVICES: DentalService[] = [
       "Assessment of enamel health and existing restorations to determine suitability.",
       "Overview of available whitening pathways and aftercare considerations.",
     ],
-    image: "/images/services/whitening.webp",
+    image: "/images/services/whitening.jpg",
     imageAlt:
       "Cosmetic dentistry consultation with a dentist holding a shade guide",
     doctorSlugs: ["dr-maya-bennett", "dr-adrian-cole"],
@@ -109,7 +109,7 @@ export const DENTAL_SERVICES: DentalService[] = [
       "Visual walkthrough using an anatomical demonstration model.",
       "Explanation of general assessment stages and expected timelines.",
     ],
-    image: "/images/services/implants.webp",
+    image: "/images/services/implants.jpg",
     imageAlt:
       "Dentist showing an anatomical dental implant model during a consultation",
     doctorSlugs: ["dr-ethan-morgan", "dr-adrian-cole"],
@@ -137,7 +137,7 @@ export const DENTAL_SERVICES: DentalService[] = [
       "Overview of clear aligner systems and traditional orthodontic considerations.",
       "Transparent explanation of consultation stages and typical care commitments.",
     ],
-    image: "/images/services/orthodontics.webp",
+    image: "/images/services/orthodontics.jpg",
     imageAlt:
       "Orthodontist holding a clear aligner tray during a patient consultation",
     doctorSlugs: ["dr-olivia-hayes", "dr-maya-bennett"],
@@ -165,7 +165,7 @@ export const DENTAL_SERVICES: DentalService[] = [
       "Clear explanation of conservative restorative options.",
       "Collaborative planning around your comfort and priorities.",
     ],
-    image: "/images/services/restorative.webp",
+    image: "/images/services/restorative.jpg",
     imageAlt:
       "Dentist reviewing a digital dental scan with an adult patient",
     doctorSlugs: ["dr-ethan-morgan", "dr-adrian-cole"],
@@ -193,7 +193,7 @@ export const DENTAL_SERVICES: DentalService[] = [
       "Discussion of fluoride, sensitivity management, and enamel care.",
       "Simple, sustainable recommendations for daily home care.",
     ],
-    image: "/images/services/preventive.webp",
+    image: "/images/services/preventive.jpg",
     imageAlt:
       "Dental practitioner discussing daily oral care with an adult patient",
     doctorSlugs: ["dr-adrian-cole", "dr-olivia-hayes"],
@@ -221,7 +221,7 @@ export const DENTAL_SERVICES: DentalService[] = [
       "Gentle visual check of developing teeth and gums.",
       "Supportive, practical guidance for parents on brushing and habits.",
     ],
-    image: "/images/services/childrens.webp",
+    image: "/images/services/childrens.jpg",
     imageAlt:
       "Gentle dentist smiling warmly with a young child and parent in a calm clinic room",
     doctorSlugs: ["dr-adrian-cole", "dr-olivia-hayes"],

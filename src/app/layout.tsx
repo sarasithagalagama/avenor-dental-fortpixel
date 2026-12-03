@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     siteName: SITE_CONFIG.name,
     images: [
       {
-        url: "/images/og/og-default.webp",
+        url: "/images/og/og-default.jpg",
         width: 1200,
         height: 630,
         alt: "Avenor Dental modern clinic reception and lounge",
@@ -45,7 +45,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={manrope.variable}>
+    <html lang="en" className={manrope.variable} suppressHydrationWarning>
       <body className="min-h-screen bg-white text-[#17252B] antialiased selection:bg-[#167C8C] selection:text-white">
         {children}
       </body>

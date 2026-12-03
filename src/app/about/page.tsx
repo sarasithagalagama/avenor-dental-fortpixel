@@ -56,7 +56,7 @@ export default function AboutPage() {
 
             <div className="lg:col-span-6">
               <PhotographicFrame
-                src="/images/clinic/reception.webp"
+                src="/images/clinic/reception.jpg"
                 alt="Minimalist white stone dental clinic reception with soft teal accents"
                 priority
                 className="aspect-[4/3] w-full rounded-[24px]"

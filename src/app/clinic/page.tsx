@@ -17,35 +17,35 @@ const SPACES = [
     title: "Reception & Arrival",
     description:
       "A calm, unhurried welcome with white stone surfaces, soft teal accents, and natural daylight.",
-    image: "/images/clinic/reception.webp",
+    image: "/images/clinic/reception.jpg",
     alt: "Minimalist white stone dental clinic reception with soft teal accents",
   },
   {
     title: "Waiting Lounge",
     description:
       "Comfortable seating and quiet acoustics designed to make waiting feel restorative rather than clinical.",
-    image: "/images/clinic/lounge.webp",
+    image: "/images/clinic/lounge.jpg",
     alt: "Bright modern dental clinic waiting lounge with boucle armchairs and natural daylight",
   },
   {
     title: "Treatment Suites",
     description:
       "Contemporary treatment rooms equipped with ergonomic dental chairs and soft, balanced lighting.",
-    image: "/images/clinic/treatment-room.webp",
+    image: "/images/clinic/treatment-room.jpg",
     alt: "Dentist examining an adult patient in a contemporary white and teal treatment room",
   },
   {
     title: "Consultation Room",
     description:
       "Private spaces dedicated to clear, unhurried conversations about your oral health and options.",
-    image: "/images/clinic/consultation-room.webp",
+    image: "/images/clinic/consultation-room.jpg",
     alt: "Private modern dental consultation room with digital display",
   },
   {
     title: "Sterilization & Prep",
     description:
       "Immaculate clinical preparation areas designed around modern hygiene and workflow clarity.",
-    image: "/images/clinic/sterilization.webp",
+    image: "/images/clinic/sterilization.jpg",
     alt: "Pristine modern dental sterilization and clinical preparation area",
   },
 ];

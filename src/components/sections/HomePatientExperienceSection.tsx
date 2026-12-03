@@ -55,17 +55,17 @@ export function HomePatientExperienceSection() {
 
           <div className="lg:col-span-7 grid grid-cols-1 gap-4 sm:grid-cols-2">
             <PhotographicFrame
-              src="/images/clinic/reception.webp"
+              src="/images/clinic/reception.jpg"
               alt="Minimalist white stone dental clinic reception with soft teal accents"
               className="aspect-[4/3] w-full rounded-[20px] sm:col-span-2"
             />
             <PhotographicFrame
-              src="/images/clinic/lounge.webp"
+              src="/images/clinic/lounge.jpg"
               alt="Bright modern dental clinic waiting lounge with boucle armchairs and natural daylight"
               className="aspect-[4/3] w-full rounded-[20px]"
             />
             <PhotographicFrame
-              src="/images/clinic/consultation-room.webp"
+              src="/images/clinic/consultation-room.jpg"
               alt="Private modern dental consultation room with digital display"
               className="aspect-[4/3] w-full rounded-[20px]"
             />

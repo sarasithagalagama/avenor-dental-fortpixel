@@ -9,7 +9,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
     publishedAt: "2026-10-12",
     excerpt:
       "A consistent, unhurried daily routine is the foundation of long-term oral health. Here is how to keep it practical and effective.",
-    image: "/images/journal/daily-oral-care.webp",
+    image: "/images/journal/daily-oral-care.jpg",
     imageAlt:
       "Minimalist bathroom vanity with matte white electric toothbrush and ceramic cup",
     sections: [
@@ -43,7 +43,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
     publishedAt: "2026-10-28",
     excerpt:
       "Knowing what happens during an examination can make your visit feel calmer, clearer, and more predictable.",
-    image: "/images/journal/routine-examination.webp",
+    image: "/images/journal/routine-examination.jpg",
     imageAlt:
       "Calm adult patient speaking with a dentist in a bright modern clinic",
     sections: [
@@ -76,7 +76,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
     publishedAt: "2026-11-09",
     excerpt:
       "How professional hygiene appointments complement your daily brushing and support long-term gum health.",
-    image: "/images/journal/professional-cleaning.webp",
+    image: "/images/journal/professional-cleaning.jpg",
     imageAlt:
       "Sterile modern dental hygiene instruments neatly arranged on a crisp white tray",
     sections: [
@@ -108,7 +108,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
     publishedAt: "2026-11-21",
     excerpt:
       "Questions to bring to an alignment consultation so you can compare clear aligners and other pathways with confidence.",
-    image: "/images/journal/orthodontic-options.webp",
+    image: "/images/journal/orthodontic-options.jpg",
     imageAlt:
       "Transparent clear dental aligner resting on a matte white and soft-teal surface",
     sections: [
